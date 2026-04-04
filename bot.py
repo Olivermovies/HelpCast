@@ -1,7 +1,7 @@
 from telegram.ext import Updater, CommandHandler
 import requests
 
-TOKEN = "SEU_TOKEN_BOT"
+TOKEN = "8694845121:AAH5H5jpw6Yfqq4vYBRc7s7rdUmtWka0nSc"
 
 def start(update, context):
     update.message.reply_text("Bem-vindo! Digite /comprar")
